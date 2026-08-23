@@ -1,5 +1,5 @@
 // AFFA 6v6 simulator service worker: precache the app shell so it runs fully offline.
-const CACHE = 'affa6v6-v1';
+const CACHE = 'affa6v6-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
