@@ -1,0 +1,16 @@
+{
+  "name": "AFFA 6v6 Play Simulator",
+  "short_name": "AFFA 6v6",
+  "description": "11U 6v6 flag football play simulator (AFFA Fall 2026).",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07110c",
+  "theme_color": "#07110c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
